@@ -83,7 +83,7 @@ store. Without the binary, the same pairing is a positional paste, e.g.
 ## Versions
 
 The repository is released as **git tags**; each tag is a self-consistent
-snapshot (every file bound by `SHA256SUMS`). Use the latest tag (**v8.6**) unless
+snapshot (every file bound by `SHA256SUMS`). Use the latest tag (**v8.7**) unless
 you need to reproduce an older result.
 
 Common build parameters across all platforms:
@@ -101,6 +101,11 @@ Common build parameters across all platforms:
   against sesame's `probe_strand`.
 - **Masks:** mapping masks (`M_mapping`, `M_nonuniq`) from the alignment; SNP
   masks from dbSNP (human) / Mouse Genomes Project strain SNPs (mm10).
+  EPICv2 `M_nvDesign` (v8.7): 550 of the 824 `nv` probes whose design cannot
+  report a variant allele fraction (Infinium-I beads that differ at internal
+  CpGs, same-colour or CpG-target Infinium-II, off-site alignment) or that
+  call mutations in normal samples; part of `M_general`. Details:
+  [EPICv2 nv probe QC](https://zwdzwd.github.io/InfiniumAnnotation/EPICv2_nv_QC.html).
 - **Titration** (v8.4): fitted on BS-converted methylation standards (0, 5,
   10, 25, 50, 75, 100 %) run through sesame's default prep (QCDPB); replicate
   arrays of one fraction averaged. EPICv2: 206909630042 R01-R07C01 (Kaur
@@ -116,7 +121,8 @@ Tag history: `v1` MSA · `v2` +postalt, +EPICv2 · `v3` +HM450/EPIC, +`coord` ·
 `v8.4` +`titration` (EPICv2/MSA/MM285) ·
 `v8.5` channel fallback on HM27 (1 probe) ·
 `v8.6` +`<PLAT>.<build>.cr` genomic-order maps and `<PLAT>.ordering.cx`
-(YAME v2.0 formats).
+(YAME v2.0 formats) ·
+`v8.7` EPICv2 mask +`M_nvDesign` (550 `nv` probes).
 
 ## References
 

@@ -1,25 +1,26 @@
-M_1baseSwitchSNP_AFR_1pt	0
-M_1baseSwitchSNP_AMR_1pt	52953088
-M_1baseSwitchSNP_EAS_1pt	84344832
-M_1baseSwitchSNP_EUR_1pt	115736576
-M_1baseSwitchSNP_SAS_1pt	146407424
-M_1baseSwitchSNPcommon_1pt	181075968
-M_1baseSwitchSNPcommon_5pt	209518592
-M_2extBase_SNP_AFR_1pt	233635840
-M_2extBase_SNP_AMR_1pt	1753088000
-M_2extBase_SNP_EAS_1pt	2588606464
-M_2extBase_SNP_EUR_1pt	3401318400
-M_2extBase_SNP_SAS_1pt	4235329536
-M_2extBase_SNPcommon_1pt	5113970688
-M_2extBase_SNPcommon_5pt	5967904768
-M_SNP_AFR_1pt	6550978560
-M_SNP_AMR_1pt	8460304384
-M_SNP_EAS_1pt	9466085376
-M_SNP_EUR_1pt	10446110720
-M_SNP_SAS_1pt	11451170816
-M_SNPcommon_1pt	12522487808
-M_SNPcommon_5pt	13536395264
-M_general	14196932608
-M_mapping	16331374592
-M_nonuniq	16447504384
-M_uncorr_titration	18106417152
+M_1baseSwitchSNP_AFR_1pt	0	f1.2ifw.k3iy.mg_0.0_0_0_h_0.b6uw_1ecv_cl_0_0.k1l5a8x2
+M_1baseSwitchSNP_AMR_1pt	52953088	f1.2ifw.k3iy.db_0.0_0_s_h_0.b6uw_1ecv_70_0_0.k1q5ntrv
+M_1baseSwitchSNP_EAS_1pt	84344832	f1.2ifw.k3iy.db_0.0_0_s_h_0.b6uw_1ecv_6z_0_0.kfuf4ty
+M_1baseSwitchSNP_EUR_1pt	115736576	f1.2ifw.k3iy.d0_0.0_0_s_h_0.b6uw_1ecv_6k_0_0.kwbddun
+M_1baseSwitchSNP_SAS_1pt	146407424	f1.2ifw.k3iy.ep_0.0_0_s_h_0.b6uw_1ecv_7k_0_0.k1awlzky
+M_1baseSwitchSNPcommon_1pt	181075968	f1.2ifw.k3iy.c2_0.0_0_s_h_0.b6uw_1ecv_63_0_0.kcbc0vm
+M_1baseSwitchSNPcommon_5pt	209518592	f1.2ifw.k3iy.a8_0.0_0_s_h_0.b6uw_1ecv_4x_0_0.k5j83o2
+M_2extBase_SNP_AFR_1pt	233635840	f1.2ifw.k3iy.hw1_0.0_0_s_h_4.b6uw_1ecv_9zx_0_w.k1l55b0b
+M_2extBase_SNP_AMR_1pt	1753088000	f1.2ifw.k3iy.9u5_0.0_0_s_h_0.b6uw_1ecv_5dh_0_0.kuthqwd
+M_2extBase_SNP_EAS_1pt	2588606464	f1.2ifw.k3iy.9kh_0.0_0_s_h_0.b6uw_1ecv_5an_0_0.k19pjmlv
+M_2extBase_SNP_EUR_1pt	3401318400	f1.2ifw.k3iy.9ti_0.0_0_s_h_0.b6uw_1ecv_5dg_0_0.k1d7qqrs
+M_2extBase_SNP_SAS_1pt	4235329536	f1.2ifw.k3iy.acf_0.0_0_s_h_0.b6uw_1ecv_5qu_0_0.ksid63k
+M_2extBase_SNPcommon_1pt	5113970688	f1.2ifw.k3iy.a1y_0.0_0_s_h_0.b6uw_1ecv_5hy_0_0.ksjuh6t
+M_2extBase_SNPcommon_5pt	5967904768	f1.2ifw.k3iy.6v5_0.0_0_s_h_0.b6uw_1ecv_3sr_0_0.k85q5t4
+M_SNP_AFR_1pt	6550978560	f1.2ifw.k3iy.mha_0.0_0_s_h_0.b6uw_1ecv_cdt_0_0.k1y8xd6k
+M_SNP_AMR_1pt	8460304384	f1.2ifw.k3iy.bub_0.0_0_s_h_0.b6uw_1ecv_6cg_0_0.kfepow8
+M_SNP_EAS_1pt	9466085376	f1.2ifw.k3iy.bje_0.0_0_s_h_0.b6uw_1ecv_69j_0_0.k3fpjef
+M_SNP_EUR_1pt	10446110720	f1.2ifw.k3iy.bu0_0.0_0_s_h_0.b6uw_1ecv_6ds_0_1.kei28gk
+M_SNP_SAS_1pt	11451170816	f1.2ifw.k3iy.cm3_0.0_0_s_h_0.b6uw_1ecv_6vm_0_0.k2j207g
+M_SNPcommon_1pt	12522487808	f1.2ifw.k3iy.bxr_0.0_0_s_h_0.b6uw_1ecv_6bk_0_0.k1dz5anc
+M_SNPcommon_5pt	13536395264	f1.2ifw.k3iy.7rz_0.0_0_s_h_0.b6uw_1ecv_437_0_0.kmaz5p3
+M_general	14196932608	f1.2ifw.k3iy.p7x_0.0_0_s_h_0.b6uw_1ecv_d4m_0_0.k1a1w0dj
+M_mapping	16338976768	f1.2ifw.k3iy.1d8_0.0_0_s_h_0.b6uw_1ecv_j6_0_0.k1vpie6p
+M_nonuniq	16455106560	f1.2ifw.k3iy.jj5_0.0_0_s_h_0.b6uw_1ecv_a48_0_0.k16oyywg
+M_nvDesign	18114019328	f1.2ifw.k3iy.ab_0.0_0_s_h_0.b6uw_1ecv_3f_0_0.k1xan0k3
+M_uncorr_titration	18138333184	f1.2ifw.k3iy.j2v_0.0_0_s_h_0.b6uw_1ecv_ai9_0_0.k10jmrcx
